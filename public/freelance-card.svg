@@ -1,0 +1,71 @@
+<svg width="630" height="880" viewBox="0 0 630 880" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="630" y2="880" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0C0624"/>
+      <stop offset="50%" stop-color="#170B3B"/>
+      <stop offset="100%" stop-color="#07192E"/>
+    </linearGradient>
+    <linearGradient id="foilBorder" x1="0" y1="0" x2="630" y2="880" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E2E8F0"/>
+      <stop offset="35%" stop-color="#CBD5E1"/>
+      <stop offset="70%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#94A3B8"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#C084FC"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+    <radialGradient id="centerGlow" cx="50%" cy="38%" r="45%">
+      <stop offset="0%" stop-color="#7042F8" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#7042F8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Silver Outer Frame -->
+  <rect width="630" height="880" rx="28" fill="url(#foilBorder)"/>
+  <rect x="24" y="24" width="582" height="832" rx="20" fill="url(#cardBg)"/>
+  <circle cx="315" cy="340" r="260" fill="url(#centerGlow)"/>
+
+  <!-- Header Bar -->
+  <rect x="46" y="48" width="180" height="34" rx="17" fill="#1F124D" stroke="#A855F7" stroke-opacity="0.6"/>
+  <text x="136" y="70" text-anchor="middle" fill="#E9D5FF" font-family="system-ui, sans-serif" font-size="13" font-weight="700" letter-spacing="1.5">FREELANCE EDITION</text>
+
+  <text x="582" y="71" text-anchor="end" fill="#67E8F9" font-family="monospace" font-size="16" font-weight="700">#001</text>
+
+  <!-- Central Artwork Frame -->
+  <rect x="46" y="102" width="538" height="360" rx="18" fill="#07031A" stroke="url(#accentGrad)" stroke-width="2.5"/>
+  <circle cx="315" cy="272" r="118" fill="#140B3B" stroke="url(#accentGrad)" stroke-width="3"/>
+  <circle cx="315" cy="272" r="90" fill="none" stroke="#FFFFFF" stroke-opacity="0.18" stroke-dasharray="6 6" stroke-width="2"/>
+  <text x="315" y="286" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="68" font-weight="900">TM</text>
+  <text x="315" y="328" text-anchor="middle" fill="#67E8F9" font-family="monospace" font-size="14" font-weight="700" letter-spacing="2">FULL STACK</text>
+
+  <!-- Floating Tech Orbs -->
+  <rect x="70" y="128" width="110" height="32" rx="16" fill="#1E1048" stroke="#F97316" stroke-width="1.5"/>
+  <text x="125" y="149" text-anchor="middle" fill="#FDBA74" font-family="system-ui, sans-serif" font-size="13" font-weight="700">Core Java</text>
+
+  <rect x="450" y="128" width="110" height="32" rx="16" fill="#1E1048" stroke="#A855F7" stroke-width="1.5"/>
+  <text x="505" y="149" text-anchor="middle" fill="#E9D5FF" font-family="system-ui, sans-serif" font-size="13" font-weight="700">Kotlin UI</text>
+
+  <rect x="70" y="408" width="125" height="32" rx="16" fill="#0D2742" stroke="#22D3EE" stroke-width="1.5"/>
+  <text x="132" y="429" text-anchor="middle" fill="#A5F3FC" font-family="system-ui, sans-serif" font-size="13" font-weight="700">Web &amp; APIs</text>
+
+  <rect x="435" y="408" width="125" height="32" rx="16" fill="#0D2742" stroke="#34D399" stroke-width="1.5"/>
+  <text x="497" y="429" text-anchor="middle" fill="#A7F3D0" font-family="system-ui, sans-serif" font-size="13" font-weight="700">AI &amp; Agents</text>
+
+  <!-- Name & Role -->
+  <text x="50" y="518" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="34" font-weight="800">THIRUSELVAM M</text>
+  <text x="50" y="550" fill="#67E8F9" font-family="system-ui, sans-serif" font-size="18" font-weight="600">Full Stack • Android • AI-Assisted Builder</text>
+
+  <!-- Stats / Specs -->
+  <rect x="46" y="578" width="538" height="175" rx="16" fill="#100830" stroke="#7042F8" stroke-opacity="0.45"/>
+  <text x="68" y="614" fill="#E9D5FF" font-family="system-ui, sans-serif" font-size="15" font-weight="700">WHAT I BUILD FOR CLIENTS</text>
+  <text x="68" y="646" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="14">• Responsive Websites &amp; Next.js / JS Frontends</text>
+  <text x="68" y="674" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="14">• Android Apps with Kotlin, Jetpack Compose &amp; Firebase</text>
+  <text x="68" y="702" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="14">• Core Java Client-Server Systems &amp; MySQL Backends</text>
+  <text x="68" y="730" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="14">• Gemini / Groq LLM Integrations &amp; Browser Extensions</text>
+
+  <!-- Bottom Bar -->
+  <line x1="46" y1="784" x2="584" y2="784" stroke="#FFFFFF" stroke-opacity="0.16"/>
+  <text x="50" y="820" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="14">Chennai, India • Available for Projects</text>
+  <text x="580" y="820" text-anchor="end" fill="#67E8F9" font-family="system-ui, sans-serif" font-size="14" font-weight="700">Click card to flip ↻</text>
+</svg>

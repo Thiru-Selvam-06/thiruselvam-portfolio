@@ -42,6 +42,12 @@ export const Navbar = () => {
               </Link>
             ))}
             <Link
+              href="/freelancing"
+              className="cursor-pointer text-purple-300 hover:text-white transition whitespace-nowrap font-medium"
+            >
+              Freelancing
+            </Link>
+            <Link
               href="/resume?download=1"
               className="cursor-pointer text-cyan-300 hover:text-white transition whitespace-nowrap font-medium"
             >
@@ -91,6 +97,13 @@ export const Navbar = () => {
                 {link.title}
               </Link>
             ))}
+            <Link
+              href="/freelancing"
+              className="cursor-pointer text-purple-300 hover:text-white transition text-center font-medium"
+              onClick={() => setIsMobileMenuOpen(false)}
+            >
+              Freelancing
+            </Link>
             <Link
               href="/resume?download=1"
               className="cursor-pointer text-cyan-300 hover:text-white transition text-center font-medium"

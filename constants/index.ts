@@ -558,6 +558,16 @@ export const FOOTER_DATA = [
         icon: null,
         link: "/#education",
       },
+      {
+        name: "Freelancing",
+        icon: null,
+        link: "/freelancing",
+      },
+      {
+        name: "Resume",
+        icon: null,
+        link: "/resume?download=1",
+      },
     ],
   },
 ] as const;

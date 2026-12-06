@@ -34,13 +34,23 @@ export const NptelFlipCard = ({
   return (
     <>
       <motion.div
-        animate={isFlipped ? { y: 0 } : { y: [0, -7, 0] }}
+        animate={
+          isFlipped
+            ? { x: 0, y: 0, rotate: 0, scale: 1 }
+            : {
+                y: [0, -15, 0, -10, 0, -4, 0],
+                x: [0, -2, 2, -2, 2, -1, 1, 0],
+                rotate: [0, -1.8, 1.8, -1.4, 1.4, 0, 0],
+                scale: [1, 1.03, 0.99, 1.02, 1, 1.01, 1],
+              }
+        }
         transition={
           isFlipped
             ? { duration: 0.25 }
             : {
-                duration: 2.2,
+                duration: 1.15,
                 repeat: Infinity,
+                repeatDelay: 0.45,
                 ease: "easeInOut",
               }
         }

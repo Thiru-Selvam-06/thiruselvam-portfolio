@@ -1,0 +1,41 @@
+<svg width="630" height="880" viewBox="0 0 630 880" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="backBg" x1="0" y1="0" x2="630" y2="880" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#07031A"/>
+      <stop offset="100%" stop-color="#150B38"/>
+    </linearGradient>
+    <linearGradient id="backFoil" x1="0" y1="0" x2="630" y2="880" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E2E8F0"/>
+      <stop offset="50%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#94A3B8"/>
+    </linearGradient>
+    <linearGradient id="backAccent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="630" height="880" rx="28" fill="url(#backFoil)"/>
+  <rect x="24" y="24" width="582" height="832" rx="20" fill="url(#backBg)"/>
+
+  <text x="315" y="105" text-anchor="middle" fill="#67E8F9" font-family="monospace" font-size="14" font-weight="700" letter-spacing="3">DIRECT CONTACT CARD</text>
+  <text x="315" y="150" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="32" font-weight="800">Work With Me</text>
+
+  <rect x="54" y="195" width="522" height="150" rx="18" fill="#100830" stroke="url(#backAccent)" stroke-width="2"/>
+  <text x="84" y="238" fill="#E9D5FF" font-family="system-ui, sans-serif" font-size="16" font-weight="700">EMAIL</text>
+  <text x="84" y="272" fill="#FFFFFF" font-family="monospace" font-size="20" font-weight="700">thiruselvam400@gmail.com</text>
+  <text x="84" y="312" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="14">Fast response for web, Android, Java &amp; AI projects</text>
+
+  <rect x="54" y="375" width="522" height="140" rx="18" fill="#0B1830" stroke="#22D3EE" stroke-opacity="0.5"/>
+  <text x="84" y="418" fill="#67E8F9" font-family="system-ui, sans-serif" font-size="16" font-weight="700">PHONE &amp; LOCATION</text>
+  <text x="84" y="454" fill="#FFFFFF" font-family="monospace" font-size="20" font-weight="700">+91 8939889471</text>
+  <text x="84" y="488" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="15">Chennai, India (Remote &amp; Local Friendly)</text>
+
+  <rect x="54" y="545" width="522" height="190" rx="18" fill="#100830" stroke="#7042F8" stroke-opacity="0.45"/>
+  <text x="84" y="590" fill="#E9D5FF" font-family="system-ui, sans-serif" font-size="16" font-weight="700">PROCESS</text>
+  <text x="84" y="628" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="15">1. Share your project requirements in the form</text>
+  <text x="84" y="660" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="15">2. Scope, timeline &amp; architecture alignment</text>
+  <text x="84" y="692" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="15">3. Iterative build, testing &amp; clean delivery</text>
+
+  <text x="315" y="810" text-anchor="middle" fill="#67E8F9" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Click card to flip back ↻</text>
+</svg>
