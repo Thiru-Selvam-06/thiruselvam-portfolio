@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { useState, type FormEvent } from "react";
 import {
@@ -7,6 +8,8 @@ import {
   CheckCircle2,
   Copy,
   Mail,
+  MapPin,
+  Phone,
   Send,
   Sparkles,
 } from "lucide-react";
@@ -173,13 +176,59 @@ export default function FreelancingPage() {
             </div>
           </div>
 
-          {/* Right Column: Project Inquiry Form */}
-          <div className="lg:col-span-7 rounded-3xl border border-white/15 bg-gradient-to-br from-zinc-900/90 via-[#080418]/95 to-black p-6 md:p-8 shadow-2xl">
-            <div className="flex items-center justify-between gap-3 pb-4 mb-6 border-b border-white/10">
-              <div>
+          {/* Right Column: Contact Profile + Project Inquiry Form */}
+          <div className="lg:col-span-7 rounded-3xl border border-white/15 bg-gradient-to-br from-zinc-900/90 via-[#080418]/95 to-black p-6 md:p-8 shadow-2xl space-y-6">
+            {/* Direct Contact Banner with Clear Photo */}
+            <div className="flex flex-col sm:flex-row items-center gap-5 rounded-2xl border border-white/15 bg-[#0B0628]/90 p-4">
+              <div className="relative w-32 h-40 sm:w-36 sm:h-44 shrink-0 overflow-hidden rounded-2xl border border-white/20 shadow-lg bg-zinc-900">
+                <Image
+                  src="/thiruselvam-photo.jpg"
+                  alt="Thiruselvam M"
+                  fill
+                  sizes="144px"
+                  priority
+                  className="object-cover object-top"
+                />
+              </div>
+
+              <div className="flex-1 text-center sm:text-left space-y-2">
+                <div className="inline-flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-wider text-emerald-300 px-2.5 py-0.5 rounded-full border border-emerald-500/35 bg-emerald-950/40">
+                  Direct Contact
+                </div>
                 <h2 className="text-xl font-bold text-white">
-                  Project Inquiry Form
+                  {PROFILE.name}
                 </h2>
+                <p className="text-xs text-cyan-300 font-medium">
+                  {PROFILE.role} • Core Java, Kotlin &amp; AI Workflows
+                </p>
+                <div className="flex flex-wrap justify-center sm:justify-start gap-x-4 gap-y-1.5 text-xs text-zinc-300 pt-1">
+                  <a
+                    href={`mailto:${PROFILE.email}`}
+                    className="inline-flex items-center gap-1.5 hover:text-white transition"
+                  >
+                    <Mail className="h-3.5 w-3.5 text-purple-400" />
+                    {PROFILE.email}
+                  </a>
+                  <a
+                    href={`tel:${PROFILE.phone}`}
+                    className="inline-flex items-center gap-1.5 hover:text-white transition"
+                  >
+                    <Phone className="h-3.5 w-3.5 text-cyan-400" />
+                    {PROFILE.phone}
+                  </a>
+                  <span className="inline-flex items-center gap-1.5 text-zinc-400">
+                    <MapPin className="h-3.5 w-3.5 text-purple-400" />
+                    {PROFILE.location}
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            <div className="flex items-center justify-between gap-3 pb-4 border-b border-white/10">
+              <div>
+                <h3 className="text-xl font-bold text-white">
+                  Project Inquiry Form
+                </h3>
                 <p className="text-xs text-zinc-400 mt-0.5">
                   Send your requirements directly to {PROFILE.email}
                 </p>

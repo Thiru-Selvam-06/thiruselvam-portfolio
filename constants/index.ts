@@ -1,4 +1,4 @@
-import { FaEnvelope, FaMapMarkerAlt, FaPhone } from "react-icons/fa";
+import { FaBriefcase, FaEnvelope, FaMapMarkerAlt, FaPhone } from "react-icons/fa";
 import { RxGithubLogo, RxLinkedinLogo } from "react-icons/rx";
 
 export const PROFILE = {
@@ -503,6 +503,11 @@ export const FOOTER_DATA = [
         icon: RxLinkedinLogo,
         link: PROFILE.linkedin,
       },
+      {
+        name: "Freelancing",
+        icon: FaBriefcase,
+        link: "/freelancing",
+      },
     ],
   },
   {
@@ -557,11 +562,6 @@ export const FOOTER_DATA = [
         name: "Education",
         icon: null,
         link: "/#education",
-      },
-      {
-        name: "Freelancing",
-        icon: null,
-        link: "/freelancing",
       },
       {
         name: "Resume",

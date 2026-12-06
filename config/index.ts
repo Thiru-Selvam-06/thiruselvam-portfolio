@@ -3,8 +3,8 @@ import type { Metadata } from "next";
 export const siteConfig: Metadata = {
   metadataBase: new URL("https://thiruselvam-portfolio.vercel.app"),
   title: {
-    default: "THIRUSELVAM M | Full Stack Developer",
-    template: "%s | THIRUSELVAM M",
+    default: "Thiruselvam | Full Stack Developer",
+    template: "%s | Thiruselvam",
   },
   description:
     "MCA student and Full Stack Developer specializing in Core Java client-server systems, Kotlin & Jetpack Compose Android apps, and AI-powered web tools with MySQL, Firebase, and modern LLM workflows.",
@@ -42,7 +42,7 @@ export const siteConfig: Metadata = {
     type: "website",
     locale: "en_US",
     url: "https://thiruselvam-portfolio.vercel.app",
-    title: "THIRUSELVAM M | Full Stack Developer",
+    title: "Thiruselvam | Full Stack Developer",
     description:
       "MCA student and Full Stack Developer specializing in Core Java client-server systems, Kotlin & Jetpack Compose Android apps, and AI-powered web tools.",
     siteName: "THIRUSELVAM M Portfolio",
@@ -57,7 +57,7 @@ export const siteConfig: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "THIRUSELVAM M | Full Stack Developer",
+    title: "Thiruselvam | Full Stack Developer",
     description:
       "MCA student and Full Stack Developer specializing in Core Java client-server systems, Kotlin & Jetpack Compose Android apps, and AI-powered web tools.",
     images: ["/og-image.png"],

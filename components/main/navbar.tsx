@@ -15,14 +15,14 @@ export const Navbar = () => {
         {/* Logo + Name */}
         <Link href="/#about-me" className="flex items-center shrink-0">
           <Image
-            src="/logo.png"
+            src="/avatar.jpg"
             alt={`${PROFILE.name} Logo`}
-            width={52}
-            height={52}
+            width={38}
+            height={38}
             loading="eager"
             draggable={false}
-            style={{ width: "auto", height: "46px" }}
-            className="cursor-pointer"
+            style={{ width: "38px", height: "38px" }}
+            className="cursor-pointer rounded-xl border border-white/20 object-cover"
           />
           <div className="hidden md:flex font-bold ml-[10px] text-gray-200 whitespace-nowrap">
             {PROFILE.name}
@@ -43,6 +43,8 @@ export const Navbar = () => {
             ))}
             <Link
               href="/freelancing"
+              target="_blank"
+              rel="noreferrer noopener"
               className="cursor-pointer text-purple-300 hover:text-white transition whitespace-nowrap font-medium"
             >
               Freelancing
@@ -99,6 +101,8 @@ export const Navbar = () => {
             ))}
             <Link
               href="/freelancing"
+              target="_blank"
+              rel="noreferrer noopener"
               className="cursor-pointer text-purple-300 hover:text-white transition text-center font-medium"
               onClick={() => setIsMobileMenuOpen(false)}
             >
