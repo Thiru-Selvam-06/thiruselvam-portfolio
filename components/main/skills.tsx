@@ -48,7 +48,7 @@ const CATEGORY_THEMES: Record<
     tag: "Data & Workflow",
     iconSrc: "/icons/skill-db.png",
     bannerSrc: "/banners/css-glitch.jpg",
-    bannerFitClass: "object-cover object-center",
+    bannerFitClass: "object-cover object-top",
     bannerBgClass: "bg-[#060606]",
   },
   "Core Subjects & Concepts": {

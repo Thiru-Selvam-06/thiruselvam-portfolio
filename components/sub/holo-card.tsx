@@ -280,14 +280,17 @@ void main() {
   float inArtX = smoothstep(0.068, 0.082, uv.x) * (1.0 - smoothstep(0.918, 0.932, uv.x));
   float inArtY = smoothstep(0.112, 0.126, uv.y) * (1.0 - smoothstep(0.515, 0.530, uv.y));
   float artMask = inArtX * inArtY * uClearArt;
-  float strength = uIntensity * f.mask * (1.0 - frame) * awake * (1.0 - artMask);
+  float inkPeak = max(art.r, max(art.g, art.b));
+  float textMask = smoothstep(0.05, 0.18, inkPeak) * uClearArt;
+  float interiorCap = mix(1.0, 0.34, uClearArt);
+  float strength = uIntensity * f.mask * (1.0 - frame) * awake * (1.0 - artMask) * (1.0 - textMask * 0.94) * interiorCap;
   float band = uPreset == 5 ? spoke : layered ? 0.25 + 0.75 * smoothstep(0.3, 0.95, 0.5 + 0.5 * cos(phase * TAU * 0.5 + 1.3)) : 1.0;
   vec3 color = layered
     ? 1.0 - (1.0 - art) * (1.0 - clamp(foil * look.w * band * strength, 0.0, 1.0))
     : mix(art, foil, clamp(strength * look.w, 0.0, 1.0));
   color += sparkles(p, halfway, sweep, mix(0.55, 1.0, tilted)) * uEdge * frame;
   color += uFoil * sheen * 0.12 * frame;
-  color += vec3(sheen * 0.07 + shine * 0.3) * uGlare * (1.0 - artMask * 0.85);
+  color += vec3(sheen * 0.07 + shine * 0.3) * uGlare * (1.0 - artMask * 0.85) * (1.0 - textMask * 0.65);
   color = pow(clamp(color, 0.0, 1.0), vec3(1.0 / 2.2));
   outColor = vec4(color * alpha, alpha);
 }
