@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import {
   ArrowRight,
@@ -59,17 +60,24 @@ export const AIDevelopment = () => {
           >
             <div className="h-full rounded-[28px] border border-white/15 bg-gradient-to-b from-[#0D0726] via-[#07031A] to-[#040111] p-3.5 shadow-2xl hover:border-purple-400/50 transition-all duration-300 flex flex-col justify-between">
               <div>
-                {/* Top Aurora Mesh Banner */}
-                <div
-                  className="relative h-28 w-full rounded-[20px] overflow-hidden border border-white/10"
-                  style={{
-                    background:
-                      "radial-gradient(ellipse at 18% 25%, rgba(168, 85, 247, 0.78), transparent 55%), radial-gradient(ellipse at 85% 78%, rgba(34, 211, 238, 0.68), transparent 55%), linear-gradient(135deg, #241054 0%, #0b0624 55%, #07223a 100%)",
-                  }}
-                >
-                  <div className="absolute top-3 right-3 inline-flex items-center gap-1.5 text-[11px] font-semibold text-white/90 px-2.5 py-1 rounded-full bg-black/35 border border-white/15">
-                    <Sparkles className="h-3 w-3 text-cyan-300" />
-                    6 Months Hands-On
+                {/* Top Banner */}
+                <div className="relative h-32 sm:h-36 w-full rounded-[20px] overflow-hidden border border-white/10 bg-black">
+                  <Image
+                    src="/banners/hands-projects.jpg"
+                    alt="Prompting and projects banner"
+                    fill
+                    sizes="(max-width: 1024px) 100vw, 540px"
+                    className="object-contain object-center"
+                  />
+                  <div
+                    aria-hidden="true"
+                    className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#07031A]/70 via-transparent to-purple-900/15"
+                  />
+                  <div className="relative z-10 flex justify-end p-3">
+                    <span className="inline-flex items-center gap-1.5 text-[11px] font-semibold text-white/95 px-2.5 py-1 rounded-full bg-black/60 backdrop-blur-sm border border-white/15">
+                      <Sparkles className="h-3 w-3 text-cyan-300" />
+                      6 Months Hands-On
+                    </span>
                   </div>
                 </div>
 
@@ -184,17 +192,24 @@ export const AIDevelopment = () => {
           >
             <div className="h-full rounded-[28px] border border-white/15 bg-gradient-to-b from-[#0D0726] via-[#07031A] to-[#040111] p-3.5 shadow-2xl hover:border-cyan-400/50 transition-all duration-300 flex flex-col justify-between">
               <div>
-                {/* Top Aurora Mesh Banner */}
-                <div
-                  className="relative h-28 w-full rounded-[20px] overflow-hidden border border-white/10"
-                  style={{
-                    background:
-                      "radial-gradient(ellipse at 78% 22%, rgba(34, 211, 238, 0.72), transparent 55%), radial-gradient(ellipse at 20% 78%, rgba(168, 85, 247, 0.72), transparent 55%), linear-gradient(135deg, #07223a 0%, #0b0624 55%, #241054 100%)",
-                  }}
-                >
-                  <div className="absolute top-3 right-3 inline-flex items-center gap-1.5 text-[11px] font-semibold text-white/90 px-2.5 py-1 rounded-full bg-black/35 border border-white/15">
-                    <ShieldCheck className="h-3 w-3 text-emerald-300" />
-                    Verified Output
+                {/* Top Banner */}
+                <div className="relative h-32 sm:h-36 w-full rounded-[20px] overflow-hidden border border-white/10 bg-[#050507]">
+                  <Image
+                    src="/banners/nodes-network.jpg"
+                    alt="Connected AI engineering workflow banner"
+                    fill
+                    sizes="(max-width: 1024px) 100vw, 540px"
+                    className="object-cover object-right"
+                  />
+                  <div
+                    aria-hidden="true"
+                    className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#07031A]/75 via-transparent to-cyan-900/15"
+                  />
+                  <div className="relative z-10 flex justify-end p-3">
+                    <span className="inline-flex items-center gap-1.5 text-[11px] font-semibold text-white/95 px-2.5 py-1 rounded-full bg-black/60 backdrop-blur-sm border border-white/15">
+                      <ShieldCheck className="h-3 w-3 text-emerald-300" />
+                      Verified Output
+                    </span>
                   </div>
                 </div>
 

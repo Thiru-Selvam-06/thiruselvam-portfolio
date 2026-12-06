@@ -12,43 +12,57 @@ const CATEGORY_THEMES: Record<
     tag: string;
     gradient: string;
     iconSrc: string;
+    bannerSrc: string;
+    bannerFitClass: string;
   }
 > = {
   "AI, Prompting & Agents": {
     tag: "Intelligent Systems",
     gradient:
-      "radial-gradient(circle at 20% 25%, rgba(168,85,247,0.45), transparent 55%), radial-gradient(circle at 80% 70%, rgba(34,211,238,0.35), transparent 55%), linear-gradient(135deg, #1E103C 0%, #0C0624 100%)",
+      "radial-gradient(circle at 20% 25%, rgba(168,85,247,0.32), transparent 55%), radial-gradient(circle at 80% 70%, rgba(34,211,238,0.22), transparent 55%)",
     iconSrc: "/icons/skill-ai.png",
+    bannerSrc: "/banners/nodes-network.jpg",
+    bannerFitClass: "object-cover object-right",
   },
   "Languages & Mobile": {
     tag: "Core Languages",
     gradient:
-      "radial-gradient(circle at 75% 25%, rgba(56,189,248,0.42), transparent 55%), radial-gradient(circle at 25% 75%, rgba(139,92,246,0.38), transparent 55%), linear-gradient(135deg, #121740 0%, #090522 100%)",
+      "radial-gradient(circle at 75% 25%, rgba(56,189,248,0.28), transparent 55%), radial-gradient(circle at 25% 75%, rgba(139,92,246,0.22), transparent 55%)",
     iconSrc: "/icons/skill-mobile.png",
+    bannerSrc: "/banners/coffee-code.png",
+    bannerFitClass: "object-contain p-1",
   },
   "Java Ecosystem": {
     tag: "Backend & Desktop",
     gradient:
-      "radial-gradient(circle at 25% 30%, rgba(192,132,252,0.42), transparent 55%), radial-gradient(circle at 80% 60%, rgba(99,102,241,0.38), transparent 55%), linear-gradient(135deg, #211044 0%, #0A0620 100%)",
+      "radial-gradient(circle at 25% 30%, rgba(192,132,252,0.28), transparent 55%), radial-gradient(circle at 80% 60%, rgba(99,102,241,0.22), transparent 55%)",
     iconSrc: "/icons/skill-java.png",
+    bannerSrc: "/banners/system-exit.png",
+    bannerFitClass: "object-contain p-1",
   },
   "Web & APIs": {
     tag: "Frontend & REST",
     gradient:
-      "radial-gradient(circle at 70% 30%, rgba(34,211,238,0.4), transparent 55%), radial-gradient(circle at 20% 70%, rgba(168,85,247,0.35), transparent 55%), linear-gradient(135deg, #0D1A3D 0%, #08041C 100%)",
+      "radial-gradient(circle at 70% 30%, rgba(34,211,238,0.28), transparent 55%), radial-gradient(circle at 20% 70%, rgba(168,85,247,0.22), transparent 55%)",
     iconSrc: "/icons/skill-web.png",
+    bannerSrc: "/banners/hello-html.jpg",
+    bannerFitClass: "object-contain p-1",
   },
   "Databases & Tools": {
     tag: "Data & Workflow",
     gradient:
-      "radial-gradient(circle at 30% 25%, rgba(99,102,241,0.42), transparent 55%), radial-gradient(circle at 80% 75%, rgba(45,212,191,0.32), transparent 55%), linear-gradient(135deg, #13113A 0%, #07031A 100%)",
+      "radial-gradient(circle at 30% 25%, rgba(99,102,241,0.28), transparent 55%), radial-gradient(circle at 80% 75%, rgba(45,212,191,0.2), transparent 55%)",
     iconSrc: "/icons/skill-db.png",
+    bannerSrc: "/banners/css-glitch.jpg",
+    bannerFitClass: "object-cover object-center",
   },
   "Core Subjects & Concepts": {
     tag: "CS Foundations",
     gradient:
-      "radial-gradient(circle at 75% 30%, rgba(217,70,239,0.36), transparent 55%), radial-gradient(circle at 20% 70%, rgba(112,66,248,0.42), transparent 55%), linear-gradient(135deg, #1D0F3B 0%, #09041D 100%)",
+      "radial-gradient(circle at 75% 30%, rgba(217,70,239,0.26), transparent 55%), radial-gradient(circle at 20% 70%, rgba(112,66,248,0.28), transparent 55%)",
     iconSrc: "/icons/skill-cs.png",
+    bannerSrc: "/banners/dino-runner.png",
+    bannerFitClass: "object-contain p-1.5",
   },
 };
 
@@ -120,8 +134,10 @@ export const Skills = () => {
           const theme = CATEGORY_THEMES[group.category] ?? {
             tag: "Technical Stack",
             gradient:
-              "radial-gradient(circle at 30% 30%, rgba(168,85,247,0.4), transparent 55%), linear-gradient(135deg, #1E103C 0%, #0C0624 100%)",
+              "radial-gradient(circle at 30% 30%, rgba(168,85,247,0.3), transparent 55%)",
             iconSrc: "/icons/skill-cs.png",
+            bannerSrc: "/banners/nodes-network.jpg",
+            bannerFitClass: "object-cover object-center",
           };
 
           return (
@@ -130,14 +146,26 @@ export const Skills = () => {
               className="relative rounded-[24px] border border-white/15 bg-gradient-to-b from-[#0D0726] via-[#07031A] to-[#040111] p-3 shadow-2xl hover:border-purple-400/50 transition-all duration-300 flex flex-col justify-between h-full"
             >
               <div>
-                {/* Aurora Mesh Banner */}
-                <div
-                  className="relative h-20 w-full rounded-[16px] overflow-hidden border border-white/10"
-                  style={{ backgroundImage: theme.gradient }}
-                >
-                  <div className="absolute inset-0 bg-[radial-gradient(rgba(255,255,255,0.08)_1px,transparent_1px)] [background-size:14px_14px] opacity-40" />
+                {/* Category Art Banner */}
+                <div className="relative h-24 w-full rounded-[16px] overflow-hidden border border-white/10 bg-black">
+                  <Image
+                    src={theme.bannerSrc}
+                    alt={`${group.category} banner`}
+                    fill
+                    sizes="(max-width: 768px) 100vw, 380px"
+                    className={theme.bannerFitClass}
+                  />
+                  <div
+                    aria-hidden="true"
+                    className="pointer-events-none absolute inset-0"
+                    style={{ backgroundImage: theme.gradient }}
+                  />
+                  <div
+                    aria-hidden="true"
+                    className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#07031A]/75 via-transparent to-transparent"
+                  />
                   <div className="relative z-10 flex justify-end p-2.5">
-                    <span className="text-[10px] font-medium tracking-wide text-white/80 rounded-full border border-white/15 bg-[#07031A]/50 backdrop-blur-sm px-2.5 py-0.5">
+                    <span className="text-[10px] font-medium tracking-wide text-white/90 rounded-full border border-white/15 bg-black/60 backdrop-blur-sm px-2.5 py-0.5">
                       {theme.tag}
                     </span>
                   </div>
