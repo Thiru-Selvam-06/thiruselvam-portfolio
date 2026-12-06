@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect x="8" y="14" width="48" height="36" rx="10" fill="#0F172A" stroke="#22D3EE" stroke-width="2.5"/>
+  <path d="M16 32h10m12 0h10" stroke="#A855F7" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="32" cy="32" r="7" fill="#22D3EE"/>
+  <text x="32" y="23" text-anchor="middle" fill="#CBD5E1" font-family="monospace" font-size="8" font-weight="700">REST</text>
+  <text x="32" y="46" text-anchor="middle" fill="#67E8F9" font-family="monospace" font-size="8" font-weight="700">API</text>
+</svg>

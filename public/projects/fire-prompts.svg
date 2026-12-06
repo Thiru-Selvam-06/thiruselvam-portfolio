@@ -1,0 +1,68 @@
+<svg width="1200" height="675" viewBox="0 0 1200 675" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1200" y2="675" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#05011A"/>
+      <stop offset="50%" stop-color="#140836"/>
+      <stop offset="100%" stop-color="#061A2E"/>
+    </linearGradient>
+    <linearGradient id="accent2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#C084FC"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+    <radialGradient id="glow2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#bg2)"/>
+  <circle cx="600" cy="340" r="330" fill="url(#glow2)"/>
+
+  <!-- Header Badge -->
+  <rect x="375" y="45" width="450" height="44" rx="22" fill="#140B3B" stroke="#7042F8" stroke-opacity="0.7"/>
+  <text x="600" y="73" text-anchor="middle" fill="#67E8F9" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="600">FIRE PROMPTS • AI PROMPT OPTIMIZER</text>
+
+  <!-- Input Card -->
+  <rect x="75" y="170" width="280" height="270" rx="18" fill="#0B0628" stroke="#7042F8" stroke-width="2"/>
+  <text x="102" y="212" fill="#E59CFF" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700">Vague Input Prompt</text>
+  <rect x="102" y="236" width="226" height="90" rx="10" fill="#160E3D" stroke="#7042F8" stroke-opacity="0.4"/>
+  <text x="118" y="268" fill="#CBD5E1" font-family="monospace" font-size="14">"Explain Java sockets</text>
+  <text x="118" y="290" fill="#CBD5E1" font-family="monospace" font-size="14">and help me code it"</text>
+  <rect x="102" y="350" width="226" height="58" rx="10" fill="#120B33"/>
+  <text x="118" y="376" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="13">Browser Extension Popup</text>
+  <text x="118" y="396" fill="#9CB2FF" font-family="monospace" font-size="12">HTML • CSS • JavaScript</text>
+
+  <!-- Arrow 1 -->
+  <path d="M355 305 L445 305" stroke="url(#accent2)" stroke-width="3"/>
+  <polygon points="445,297 463,305 445,313" fill="#22D3EE"/>
+
+  <!-- Engine Card -->
+  <rect x="465" y="145" width="270" height="320" rx="22" fill="#0F0835" stroke="url(#accent2)" stroke-width="3"/>
+  <text x="600" y="195" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="21" font-weight="700">AI Optimizer Engine</text>
+  <rect x="500" y="220" width="200" height="52" rx="12" fill="#1C104E" stroke="#A855F7" stroke-opacity="0.6"/>
+  <text x="600" y="252" text-anchor="middle" fill="#E59CFF" font-family="system-ui, sans-serif" font-size="16" font-weight="600">Gemini API</text>
+  <rect x="500" y="288" width="200" height="52" rx="12" fill="#0D2742" stroke="#06B6D4" stroke-opacity="0.6"/>
+  <text x="600" y="320" text-anchor="middle" fill="#67E8F9" font-family="system-ui, sans-serif" font-size="16" font-weight="600">Groq API</text>
+  <rect x="500" y="360" width="200" height="72" rx="12" fill="#132A2E" stroke="#22D3EE" stroke-opacity="0.5"/>
+  <text x="600" y="392" text-anchor="middle" fill="#67E8F9" font-family="system-ui, sans-serif" font-size="22" font-weight="700">+60% Quality</text>
+  <text x="600" y="416" text-anchor="middle" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="12">Side-by-Side Assessment</text>
+
+  <!-- Arrow 2 -->
+  <path d="M735 305 L825 305" stroke="url(#accent2)" stroke-width="3"/>
+  <polygon points="825,297 843,305 825,313" fill="#22D3EE"/>
+
+  <!-- Output Card -->
+  <rect x="845" y="170" width="280" height="270" rx="18" fill="#08142C" stroke="#06B6D4" stroke-width="2"/>
+  <text x="872" y="212" fill="#67E8F9" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700">Structured Output</text>
+  <rect x="872" y="236" width="226" height="96" rx="10" fill="#0E2244" stroke="#06B6D4" stroke-opacity="0.4"/>
+  <text x="888" y="262" fill="#E2E8F0" font-family="monospace" font-size="13">Role: Java Mentor</text>
+  <text x="888" y="284" fill="#CBD5E1" font-family="monospace" font-size="13">Context: Multi-client</text>
+  <text x="888" y="306" fill="#CBD5E1" font-family="monospace" font-size="13">Output: Runnable Code</text>
+  <rect x="872" y="352" width="226" height="56" rx="10" fill="#0B1B38"/>
+  <text x="888" y="376" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="13">Prompt History Saved</text>
+  <text x="888" y="396" fill="#67E8F9" font-family="monospace" font-size="12">Browser LocalStorage</text>
+
+  <!-- Bottom bar -->
+  <rect x="275" y="530" width="650" height="54" rx="14" fill="#0B0628" stroke="#2A0E61" stroke-width="2"/>
+  <text x="600" y="563" text-anchor="middle" fill="#CBD5E1" font-family="system-ui, -apple-system, sans-serif" font-size="15">Transforms vague prompts into structured AI instructions • Reusable Local History</text>
+</svg>

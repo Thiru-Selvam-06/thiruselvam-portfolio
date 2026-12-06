@@ -1,0 +1,21 @@
+{
+  "name": "THIRUSELVAM M - Full Stack Developer Portfolio",
+  "short_name": "THIRUSELVAM M",
+  "description": "MCA student and Full Stack Developer specializing in Core Java client-server systems, Kotlin & Jetpack Compose Android apps, and AI-powered web tools.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#030014",
+  "theme_color": "#030014",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "any",
+      "type": "image/x-icon"
+    },
+    {
+      "src": "/apple-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}

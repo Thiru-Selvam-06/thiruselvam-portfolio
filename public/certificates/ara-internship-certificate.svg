@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1180" fill="none">
+  <rect width="900" height="1180" rx="16" fill="#FFFFFF"/>
+  <!-- Top Brand Header -->
+  <text x="64" y="84" fill="#1E293B" font-family="system-ui, -apple-system, sans-serif" font-size="30" font-weight="700" letter-spacing="4">PROPERTY</text>
+  <line x1="64" y1="96" x2="256" y2="96" stroke="#0F766E" stroke-width="1.5"/>
+  <text x="160" y="116" text-anchor="middle" fill="#0F766E" font-family="system-ui, sans-serif" font-size="14" font-weight="600" letter-spacing="5">STREET</text>
+  <line x1="64" y1="126" x2="256" y2="126" stroke="#0F766E" stroke-width="1.5"/>
+  <line x1="48" y1="154" x2="852" y2="154" stroke="#0E7490" stroke-width="4"/>
+
+  <!-- Certificate Heading -->
+  <text x="450" y="255" text-anchor="middle" fill="#0F172A" font-family="Georgia, serif" font-size="25" font-weight="700" letter-spacing="0.5">INTERNSHIP COMPLETION CERTIFICATE</text>
+
+  <!-- Body Copy -->
+  <text x="96" y="340" fill="#1E293B" font-family="Georgia, serif" font-size="21">
+    This is to certify that <tspan font-weight="700">Mr. Thiruselvam M</tspan> has successfully completed his
+  </text>
+  <text x="96" y="374" fill="#1E293B" font-family="Georgia, serif" font-size="21">
+    Internship as a <tspan font-weight="700">Developer Intern</tspan> at <tspan font-weight="700">Ara Property Street Pvt Ltd</tspan>.
+  </text>
+
+  <text x="96" y="446" fill="#1E293B" font-family="Georgia, serif" font-size="20">He was associated with our organization for a period of One month,</text>
+  <text x="96" y="480" fill="#1E293B" font-family="Georgia, serif" font-size="20">commencing from December 20, 2025 to January 20, 2026, during which he</text>
+  <text x="96" y="514" fill="#1E293B" font-family="Georgia, serif" font-size="20">demonstrated strong technical aptitude, a willingness to learn, and a positive</text>
+  <text x="96" y="548" fill="#1E293B" font-family="Georgia, serif" font-size="20">professional attitude. Throughout his internship tenure, he actively</text>
+  <text x="96" y="582" fill="#1E293B" font-family="Georgia, serif" font-size="20">contributed to assigned development tasks and adhered to company policies</text>
+  <text x="96" y="616" fill="#1E293B" font-family="Georgia, serif" font-size="20">and working standards.</text>
+
+  <text x="96" y="688" fill="#1E293B" font-family="Georgia, serif" font-size="20">We found his performance to be sincere and satisfactory, and he showed</text>
+  <text x="96" y="722" fill="#1E293B" font-family="Georgia, serif" font-size="20">good potential for growth in the field of software development.</text>
+
+  <text x="96" y="796" fill="#1E293B" font-family="Georgia, serif" font-size="20">We wish him all the best in his future academic and professional endeavors.</text>
+
+  <!-- Signature -->
+  <path d="M540 875 c18 -20, 32 -30, 42 -10 c8 15, 22 -18, 45 -22 c18 -3, 30 6, 48 -14" stroke="#94A3B8" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <text x="535" y="920" fill="#0F172A" font-family="Georgia, serif" font-size="21" font-weight="600">DEEPAK KUMAR</text>
+  <text x="535" y="952" fill="#334155" font-family="Georgia, serif" font-size="19">DIRECTOR</text>
+
+  <!-- Bottom Wave & Footer -->
+  <path d="M0 1055 C260 1095, 650 1075, 900 945 L900 1180 L0 1180 Z" fill="#0E7490"/>
+  <path d="M0 1040 C260 1080, 620 1055, 900 915 L900 950 C630 1080, 260 1100, 0 1060 Z" fill="#E2E8F0"/>
+  <rect x="0" y="1095" width="900" height="85" fill="#0E7490"/>
+
+  <text x="450" y="1122" text-anchor="middle" fill="#E0F2FE" font-family="system-ui, sans-serif" font-size="14">
+    propertystreet.co.in/   •   support@propertystreet.co.in   •   +91 8940 913 923
+  </text>
+  <text x="450" y="1146" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="15" font-weight="600">
+    ARA Property Street Pvt. Ltd.
+  </text>
+  <text x="450" y="1166" text-anchor="middle" fill="#CCFBF1" font-family="system-ui, sans-serif" font-size="12">
+    2nd Floor, Awfis, Primus Building, Door No. SP-7A, Guindy Industrial Estate, Chennai - 600 032
+  </text>
+</svg>

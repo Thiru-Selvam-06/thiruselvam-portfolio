@@ -1,0 +1,76 @@
+<svg width="1200" height="675" viewBox="0 0 1200 675" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="1200" y2="675" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#05011A"/>
+      <stop offset="50%" stop-color="#110738"/>
+      <stop offset="100%" stop-color="#04152D"/>
+    </linearGradient>
+    <linearGradient id="accent1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#7042F8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#7042F8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#bg1)"/>
+  <circle cx="600" cy="335" r="320" fill="url(#glow1)"/>
+
+  <!-- Grid lines -->
+  <g opacity="0.12" stroke="#9CB2FF" stroke-width="1">
+    <line x1="0" y1="135" x2="1200" y2="135"/>
+    <line x1="0" y1="270" x2="1200" y2="270"/>
+    <line x1="0" y1="405" x2="1200" y2="405"/>
+    <line x1="0" y1="540" x2="1200" y2="540"/>
+    <line x1="200" y1="0" x2="200" y2="675"/>
+    <line x1="400" y1="0" x2="400" y2="675"/>
+    <line x1="600" y1="0" x2="600" y2="675"/>
+    <line x1="800" y1="0" x2="800" y2="675"/>
+    <line x1="1000" y1="0" x2="1000" y2="675"/>
+  </g>
+
+  <!-- Connection lines -->
+  <path d="M295 215 C410 215, 415 305, 480 305" stroke="url(#accent1)" stroke-width="3" stroke-dasharray="8 6"/>
+  <path d="M295 455 C410 455, 415 365, 480 365" stroke="url(#accent1)" stroke-width="3" stroke-dasharray="8 6"/>
+  <path d="M720 335 L865 335" stroke="url(#accent1)" stroke-width="3"/>
+
+  <!-- Client 1 -->
+  <rect x="85" y="145" width="210" height="140" rx="16" fill="#0B0628" stroke="#7042F8" stroke-width="2"/>
+  <text x="112" y="188" fill="#E59CFF" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700">JavaFX Client #1</text>
+  <text x="112" y="218" fill="#CBD5E1" font-family="monospace" font-size="14">Socket(host, port)</text>
+  <rect x="112" y="238" width="128" height="24" rx="12" fill="#1E1048" stroke="#A855F7" stroke-opacity="0.5"/>
+  <text x="128" y="254" fill="#E2E8F0" font-family="system-ui, sans-serif" font-size="12">Player Connected</text>
+
+  <!-- Client 2 -->
+  <rect x="85" y="385" width="210" height="140" rx="16" fill="#0B0628" stroke="#06B6D4" stroke-width="2"/>
+  <text x="112" y="428" fill="#67E8F9" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700">JavaFX Client #2</text>
+  <text x="112" y="458" fill="#CBD5E1" font-family="monospace" font-size="14">ObjectStreams I/O</text>
+  <rect x="112" y="478" width="128" height="24" rx="12" fill="#0D2742" stroke="#06B6D4" stroke-opacity="0.5"/>
+  <text x="128" y="494" fill="#E2E8F0" font-family="system-ui, sans-serif" font-size="12">Live Sync Active</text>
+
+  <!-- Core Java Server -->
+  <rect x="480" y="220" width="240" height="230" rx="22" fill="#0F0835" stroke="url(#accent1)" stroke-width="3"/>
+  <text x="600" y="275" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="700">Core Java Server</text>
+  <text x="600" y="305" text-anchor="middle" fill="#BA9CFF" font-family="monospace" font-size="15">ServerSocket + Threads</text>
+  <rect x="515" y="330" width="170" height="34" rx="8" fill="#1B104E"/>
+  <text x="600" y="352" text-anchor="middle" fill="#E2E8F0" font-family="system-ui, sans-serif" font-size="13">Shared Game State</text>
+  <rect x="515" y="376" width="170" height="34" rx="8" fill="#1B104E"/>
+  <text x="600" y="398" text-anchor="middle" fill="#E2E8F0" font-family="system-ui, sans-serif" font-size="13">OOP Client Manager</text>
+
+  <!-- MySQL Leaderboard -->
+  <rect x="865" y="210" width="250" height="250" rx="20" fill="#08142C" stroke="#06B6D4" stroke-width="2"/>
+  <text x="990" y="255" text-anchor="middle" fill="#67E8F9" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="700">MySQL Leaderboard</text>
+  <text x="990" y="280" text-anchor="middle" fill="#94A3B8" font-family="monospace" font-size="13">JDBC Persistent Storage</text>
+  <rect x="895" y="305" width="190" height="32" rx="6" fill="#0E2244"/>
+  <text x="910" y="326" fill="#F8FAFC" font-family="monospace" font-size="13">#1  Player_01   1420 pts</text>
+  <rect x="895" y="347" width="190" height="32" rx="6" fill="#0E2244"/>
+  <text x="910" y="368" fill="#CBD5E1" font-family="monospace" font-size="13">#2  Player_02   1280 pts</text>
+  <rect x="895" y="389" width="190" height="32" rx="6" fill="#0E2244"/>
+  <text x="910" y="410" fill="#94A3B8" font-family="monospace" font-size="13">#3  Player_03   1050 pts</text>
+
+  <!-- Header Badge -->
+  <rect x="425" y="45" width="350" height="44" rx="22" fill="#140B3B" stroke="#7042F8" stroke-opacity="0.7"/>
+  <text x="600" y="73" text-anchor="middle" fill="#E59CFF" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="600">CLIENT-SERVER MULTIPLAYER GAME</text>
+</svg>

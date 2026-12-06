@@ -1,0 +1,77 @@
+<svg width="1200" height="520" viewBox="0 0 1200 520" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="tracBg" x1="0" y1="0" x2="1200" y2="520" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#05011A"/>
+      <stop offset="50%" stop-color="#110738"/>
+      <stop offset="100%" stop-color="#051B2E"/>
+    </linearGradient>
+    <linearGradient id="tracAccent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="520" fill="url(#tracBg)"/>
+
+  <!-- Header badge -->
+  <rect x="330" y="34" width="540" height="42" rx="21" fill="#140B3B" stroke="#7042F8" stroke-opacity="0.7"/>
+  <text x="600" y="61" text-anchor="middle" fill="#67E8F9" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700">TRAC • ANDROID • JETPACK COMPOSE • KOTLIN • FIREBASE</text>
+
+  <!-- Phone Mockup 1: Business Overview -->
+  <rect x="85" y="110" width="275" height="365" rx="26" fill="#0B0628" stroke="#7042F8" stroke-width="2.5"/>
+  <rect x="107" y="138" width="231" height="32" rx="8" fill="#190E4F"/>
+  <text x="122" y="159" fill="#E59CFF" font-family="system-ui, sans-serif" font-size="14" font-weight="700">Business Overview</text>
+  <rect x="107" y="184" width="110" height="72" rx="10" fill="#120B33" stroke="#7042F8" stroke-opacity="0.4"/>
+  <text x="121" y="210" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="11">Collections</text>
+  <text x="121" y="238" fill="#4ADE80" font-family="monospace" font-size="16" font-weight="700">Live Sync</text>
+  <rect x="228" y="184" width="110" height="72" rx="10" fill="#0D2742" stroke="#22D3EE" stroke-opacity="0.4"/>
+  <text x="242" y="210" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="11">Credit / Due</text>
+  <text x="242" y="238" fill="#67E8F9" font-family="monospace" font-size="16" font-weight="700">Tracked</text>
+  <rect x="107" y="272" width="231" height="84" rx="10" fill="#140B3B"/>
+  <path d="M124 335 L165 312 L205 322 L250 292 L318 300" stroke="url(#tracAccent)" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <rect x="107" y="370" width="231" height="80" rx="10" fill="#0E1730"/>
+  <text x="122" y="396" fill="#E2E8F0" font-family="system-ui, sans-serif" font-size="12" font-weight="600">Role-Based Workflows</text>
+  <text x="122" y="418" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="11">Loading • Empty • Error • Data</text>
+  <text x="122" y="436" fill="#A855F7" font-family="monospace" font-size="11">Jetpack Compose UI</text>
+
+  <!-- Center Node: Firebase & Business Logic -->
+  <rect x="445" y="145" width="310" height="295" rx="22" fill="#0F0835" stroke="url(#tracAccent)" stroke-width="3"/>
+  <text x="600" y="192" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="20" font-weight="700">Firebase Live Backend</text>
+  <text x="600" y="216" text-anchor="middle" fill="#BA9CFF" font-family="monospace" font-size="13">Real-Time Collections &amp; Rules</text>
+
+  <rect x="478" y="238" width="244" height="34" rx="8" fill="#1B104E"/>
+  <text x="600" y="260" text-anchor="middle" fill="#E2E8F0" font-family="system-ui, sans-serif" font-size="13">Customers &amp; Credit / Due</text>
+
+  <rect x="478" y="282" width="244" height="34" rx="8" fill="#1B104E"/>
+  <text x="600" y="304" text-anchor="middle" fill="#E2E8F0" font-family="system-ui, sans-serif" font-size="13">Tractors, Vehicles &amp; Job Entries</text>
+
+  <rect x="478" y="326" width="244" height="34" rx="8" fill="#0D2742"/>
+  <text x="600" y="348" text-anchor="middle" fill="#67E8F9" font-family="system-ui, sans-serif" font-size="13">Balance Sheets &amp; Collection History</text>
+
+  <rect x="478" y="370" width="244" height="34" rx="8" fill="#0D2742"/>
+  <text x="600" y="392" text-anchor="middle" fill="#67E8F9" font-family="system-ui, sans-serif" font-size="13">Expense &amp; Diesel Tracking</text>
+
+  <!-- Connection Arrows -->
+  <path d="M360 292 L445 292" stroke="url(#tracAccent)" stroke-width="3" stroke-dasharray="6 5"/>
+  <path d="M755 292 L840 292" stroke="url(#tracAccent)" stroke-width="3" stroke-dasharray="6 5"/>
+
+  <!-- Phone Mockup 2: Reports & AI Workflow -->
+  <rect x="840" y="110" width="275" height="365" rx="26" fill="#08142C" stroke="#22D3EE" stroke-width="2.5"/>
+  <rect x="862" y="138" width="231" height="32" rx="8" fill="#0E2244"/>
+  <text x="877" y="159" fill="#67E8F9" font-family="system-ui, sans-serif" font-size="14" font-weight="700">Operational Reports</text>
+
+  <rect x="862" y="186" width="231" height="74" rx="10" fill="#0D203F"/>
+  <text x="877" y="210" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="13" font-weight="600">Balance Sheet &amp; Dues</text>
+  <text x="877" y="232" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="11">Improved visual hierarchy</text>
+  <text x="877" y="248" fill="#4ADE80" font-family="monospace" font-size="11">Business rules preserved</text>
+
+  <rect x="862" y="274" width="231" height="78" rx="10" fill="#0D203F"/>
+  <text x="877" y="298" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="13" font-weight="600">Diesel &amp; Expense Logs</text>
+  <text x="877" y="320" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="11">Cards, charts &amp; timelines</text>
+  <text x="877" y="336" fill="#67E8F9" font-family="monospace" font-size="11">Device-tested layouts</text>
+
+  <rect x="862" y="366" width="231" height="84" rx="10" fill="#140B3B" stroke="#7042F8" stroke-opacity="0.5"/>
+  <text x="877" y="392" fill="#E59CFF" font-family="system-ui, sans-serif" font-size="12" font-weight="700">AI-Assisted Engineering</text>
+  <text x="877" y="414" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="11">Screenshot &amp; device iteration</text>
+  <text x="877" y="434" fill="#67E8F9" font-family="monospace" font-size="11">Validated against live DB</text>
+</svg>

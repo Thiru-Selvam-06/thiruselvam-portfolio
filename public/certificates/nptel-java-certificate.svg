@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 720" fill="none">
+  <rect width="1000" height="720" rx="14" fill="#FFFFFF"/>
+
+  <!-- Top Elite Ribbon -->
+  <polygon points="425,0 575,0 555,48 445,48" fill="#8B0000"/>
+  <text x="500" y="33" text-anchor="middle" fill="#FFFFFF" font-family="Georgia, serif" font-size="26" font-weight="700">Elite</text>
+
+  <!-- NPTEL Emblem (Top Left) -->
+  <g transform="translate(86, 86)">
+    <circle cx="0" cy="0" r="40" fill="none" stroke="#8B0000" stroke-width="3" stroke-dasharray="10 6"/>
+    <circle cx="0" cy="0" r="28" fill="none" stroke="#B45309" stroke-width="2.5"/>
+    <ellipse cx="0" cy="0" rx="34" ry="12" transform="rotate(30)" fill="none" stroke="#8B0000" stroke-width="1.8"/>
+    <ellipse cx="0" cy="0" rx="34" ry="12" transform="rotate(-30)" fill="none" stroke="#B45309" stroke-width="1.8"/>
+    <circle cx="0" cy="0" r="5" fill="#8B0000"/>
+  </g>
+
+  <!-- Skill India Badge (Top Right) -->
+  <text x="900" y="102" text-anchor="middle" fill="#1E3A8A" font-family="system-ui, sans-serif" font-size="22" font-weight="800">Skill India</text>
+  <text x="900" y="122" text-anchor="middle" fill="#475569" font-family="system-ui, sans-serif" font-size="11">कौशल भारत - कुशल भारत</text>
+
+  <!-- Header -->
+  <text x="500" y="96" text-anchor="middle" fill="#991B1B" font-family="Georgia, serif" font-size="34" font-weight="700">NPTEL ONLINE CERTIFICATION</text>
+  <text x="500" y="124" text-anchor="middle" fill="#334155" font-family="system-ui, sans-serif" font-size="16">(Funded by the MoE, Govt. of India)</text>
+
+  <!-- Recipient & Course -->
+  <text x="500" y="182" text-anchor="middle" fill="#1E293B" font-family="Georgia, serif" font-size="20" font-style="italic">This certificate is awarded to</text>
+  <text x="500" y="218" text-anchor="middle" fill="#0F172A" font-family="system-ui, sans-serif" font-size="22" font-weight="800">THIRUSELVAM M</text>
+  <text x="500" y="250" text-anchor="middle" fill="#1E293B" font-family="Georgia, serif" font-size="20" font-style="italic">for successfully completing the course</text>
+  <text x="500" y="296" text-anchor="middle" fill="#0F172A" font-family="Georgia, serif" font-size="28" font-weight="700">Programming in Java</text>
+
+  <!-- Score Box -->
+  <text x="415" y="352" text-anchor="middle" fill="#1E293B" font-family="Georgia, serif" font-size="20" font-style="italic">with a consolidated score of</text>
+  <text x="580" y="354" text-anchor="middle" fill="#0F172A" font-family="system-ui, sans-serif" font-size="28" font-weight="800">72 %</text>
+
+  <rect x="225" y="372" width="550" height="46" fill="#FFFFFF" stroke="#334155" stroke-width="1.5"/>
+  <line x1="425" y1="372" x2="425" y2="418" stroke="#334155" stroke-width="1.5"/>
+  <line x1="505" y1="372" x2="505" y2="418" stroke="#334155" stroke-width="1.5"/>
+  <line x1="680" y1="372" x2="680" y2="418" stroke="#334155" stroke-width="1.5"/>
+
+  <text x="325" y="401" text-anchor="middle" fill="#0F172A" font-family="system-ui, sans-serif" font-size="18" font-weight="600">Online Assignments</text>
+  <text x="465" y="401" text-anchor="middle" fill="#0F172A" font-family="system-ui, sans-serif" font-size="18" font-weight="700">25/25</text>
+  <text x="592" y="401" text-anchor="middle" fill="#0F172A" font-family="system-ui, sans-serif" font-size="18" font-weight="600">Proctored Exam</text>
+  <text x="728" y="401" text-anchor="middle" fill="#0F172A" font-family="system-ui, sans-serif" font-size="18" font-weight="700">46.5/75</text>
+
+  <text x="500" y="454" text-anchor="middle" fill="#1E293B" font-family="Georgia, serif" font-size="18" font-style="italic">
+    Total number of candidates certified in this course: <tspan font-weight="700" font-style="normal">19306</tspan>
+  </text>
+
+  <!-- Course Period & Signature -->
+  <text x="500" y="518" text-anchor="middle" fill="#0F172A" font-family="system-ui, sans-serif" font-size="20" font-weight="700">Jan-Apr 2026</text>
+  <text x="500" y="544" text-anchor="middle" fill="#334155" font-family="system-ui, sans-serif" font-size="16" font-weight="600">(12 week course)</text>
+
+  <path d="M805 495 c12 -18, 28 -18, 34 0 c6 16, 22 -14, 40 -10 c14 3, 24 -8, 34 -12" stroke="#1E293B" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+  <text x="860" y="528" text-anchor="middle" fill="#0F172A" font-family="system-ui, sans-serif" font-size="16" font-weight="700">Prof. Haimanti Banerji</text>
+  <text x="860" y="548" text-anchor="middle" fill="#475569" font-family="system-ui, sans-serif" font-size="13">Coordinator, NPTEL</text>
+  <text x="860" y="564" text-anchor="middle" fill="#475569" font-family="system-ui, sans-serif" font-size="13">IIT Kharagpur</text>
+
+  <!-- Bottom Gold Band -->
+  <rect x="0" y="582" width="1000" height="82" fill="#F3D6A4"/>
+  <circle cx="58" cy="623" r="28" fill="#1E3A8A" fill-opacity="0.12" stroke="#1E3A8A" stroke-width="2"/>
+  <text x="58" y="628" text-anchor="middle" fill="#1E3A8A" font-family="system-ui, sans-serif" font-size="11" font-weight="800">IIT KGP</text>
+  <text x="102" y="629" fill="#0F172A" font-family="Georgia, serif" font-size="18" font-weight="600">Indian Institute of Technology Kharagpur</text>
+
+  <rect x="785" y="594" width="175" height="58" rx="10" fill="#FFFBEB" stroke="#D97706" stroke-width="1.5"/>
+  <text x="872" y="628" text-anchor="middle" fill="#0284C7" font-family="system-ui, sans-serif" font-size="24" font-weight="800">swayam</text>
+
+  <!-- Bottom Maroon Bar -->
+  <rect x="0" y="664" width="1000" height="56" fill="#8B1A1A"/>
+  <text x="24" y="698" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="16" font-weight="500">Roll No: NPTEL26CS36S1250309171</text>
+  <text x="500" y="698" text-anchor="middle" fill="#FDE68A" font-family="system-ui, sans-serif" font-size="14">Verified Elite Certificate</text>
+  <text x="976" y="698" text-anchor="end" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="16" font-weight="500">No. of credits recommended: 4</text>
+</svg>
