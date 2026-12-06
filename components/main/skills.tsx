@@ -1,12 +1,4 @@
 import Image from "next/image";
-import {
-  Bot,
-  Code2,
-  Cpu,
-  Database,
-  Globe,
-  Smartphone,
-} from "lucide-react";
 
 import AnimatedContent from "@/components/sub/animated-content";
 import { SkillDataProvider } from "@/components/sub/skill-data-provider";
@@ -19,72 +11,45 @@ const CATEGORY_THEMES: Record<
   {
     tag: string;
     gradient: string;
-    badgeBg: string;
-    icon: "bot" | "smartphone" | "code" | "globe" | "database" | "cpu";
+    iconSrc: string;
   }
 > = {
   "AI, Prompting & Agents": {
     tag: "Intelligent Systems",
     gradient:
       "radial-gradient(circle at 20% 25%, rgba(168,85,247,0.45), transparent 55%), radial-gradient(circle at 80% 70%, rgba(34,211,238,0.35), transparent 55%), linear-gradient(135deg, #1E103C 0%, #0C0624 100%)",
-    badgeBg: "from-purple-500 to-cyan-400",
-    icon: "bot",
+    iconSrc: "/icons/skill-ai.png",
   },
   "Languages & Mobile": {
     tag: "Core Languages",
     gradient:
       "radial-gradient(circle at 75% 25%, rgba(56,189,248,0.42), transparent 55%), radial-gradient(circle at 25% 75%, rgba(139,92,246,0.38), transparent 55%), linear-gradient(135deg, #121740 0%, #090522 100%)",
-    badgeBg: "from-cyan-400 to-indigo-500",
-    icon: "smartphone",
+    iconSrc: "/icons/skill-mobile.png",
   },
   "Java Ecosystem": {
     tag: "Backend & Desktop",
     gradient:
       "radial-gradient(circle at 25% 30%, rgba(192,132,252,0.42), transparent 55%), radial-gradient(circle at 80% 60%, rgba(99,102,241,0.38), transparent 55%), linear-gradient(135deg, #211044 0%, #0A0620 100%)",
-    badgeBg: "from-fuchsia-500 to-purple-500",
-    icon: "code",
+    iconSrc: "/icons/skill-java.png",
   },
   "Web & APIs": {
     tag: "Frontend & REST",
     gradient:
       "radial-gradient(circle at 70% 30%, rgba(34,211,238,0.4), transparent 55%), radial-gradient(circle at 20% 70%, rgba(168,85,247,0.35), transparent 55%), linear-gradient(135deg, #0D1A3D 0%, #08041C 100%)",
-    badgeBg: "from-sky-400 to-cyan-400",
-    icon: "globe",
+    iconSrc: "/icons/skill-web.png",
   },
   "Databases & Tools": {
     tag: "Data & Workflow",
     gradient:
       "radial-gradient(circle at 30% 25%, rgba(99,102,241,0.42), transparent 55%), radial-gradient(circle at 80% 75%, rgba(45,212,191,0.32), transparent 55%), linear-gradient(135deg, #13113A 0%, #07031A 100%)",
-    badgeBg: "from-indigo-400 to-teal-400",
-    icon: "database",
+    iconSrc: "/icons/skill-db.png",
   },
   "Core Subjects & Concepts": {
     tag: "CS Foundations",
     gradient:
       "radial-gradient(circle at 75% 30%, rgba(217,70,239,0.36), transparent 55%), radial-gradient(circle at 20% 70%, rgba(112,66,248,0.42), transparent 55%), linear-gradient(135deg, #1D0F3B 0%, #09041D 100%)",
-    badgeBg: "from-purple-400 to-pink-400",
-    icon: "cpu",
+    iconSrc: "/icons/skill-cs.png",
   },
-};
-
-const renderCategoryIcon = (
-  icon: "bot" | "smartphone" | "code" | "globe" | "database" | "cpu"
-) => {
-  const props = { className: "w-5 h-5 text-white" };
-  switch (icon) {
-    case "bot":
-      return <Bot {...props} />;
-    case "smartphone":
-      return <Smartphone {...props} />;
-    case "code":
-      return <Code2 {...props} />;
-    case "globe":
-      return <Globe {...props} />;
-    case "database":
-      return <Database {...props} />;
-    case "cpu":
-      return <Cpu {...props} />;
-  }
 };
 
 export const Skills = () => {
@@ -156,8 +121,7 @@ export const Skills = () => {
             tag: "Technical Stack",
             gradient:
               "radial-gradient(circle at 30% 30%, rgba(168,85,247,0.4), transparent 55%), linear-gradient(135deg, #1E103C 0%, #0C0624 100%)",
-            badgeBg: "from-purple-500 to-cyan-400",
-            icon: "code" as const,
+            iconSrc: "/icons/skill-cs.png",
           };
 
           return (
@@ -180,10 +144,14 @@ export const Skills = () => {
                 </div>
 
                 {/* Overlapping Circular Icon Badge */}
-                <div
-                  className={`relative -mt-6 ml-3 z-10 flex h-11 w-11 items-center justify-center rounded-full border-4 border-[#07031A] bg-gradient-to-br ${theme.badgeBg} shadow-lg`}
-                >
-                  {renderCategoryIcon(theme.icon)}
+                <div className="relative -mt-7 ml-3 z-10 h-12 w-12 overflow-hidden rounded-full border-4 border-[#07031A] bg-[#060417] shadow-lg">
+                  <Image
+                    src={theme.iconSrc}
+                    alt={`${group.category} icon`}
+                    width={48}
+                    height={48}
+                    className="h-full w-full object-cover"
+                  />
                 </div>
 
                 {/* Header Row */}
