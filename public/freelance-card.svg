@@ -16,7 +16,7 @@
       <stop offset="100%" stop-color="#22D3EE"/>
     </linearGradient>
     <radialGradient id="centerGlow" cx="50%" cy="38%" r="45%">
-      <stop offset="0%" stop-color="#7042F8" stop-opacity="0.48"/>
+      <stop offset="0%" stop-color="#7042F8" stop-opacity="0.52"/>
       <stop offset="100%" stop-color="#7042F8" stop-opacity="0"/>
     </radialGradient>
   </defs>
@@ -34,23 +34,21 @@
 
   <!-- Central Artwork Frame -->
   <rect x="46" y="102" width="538" height="360" rx="18" fill="#07031A" stroke="url(#accentGrad)" stroke-width="2.5"/>
-  <circle cx="315" cy="272" r="118" fill="#140B3B" stroke="url(#accentGrad)" stroke-width="3"/>
-  <circle cx="315" cy="272" r="90" fill="none" stroke="#FFFFFF" stroke-opacity="0.18" stroke-dasharray="6 6" stroke-width="2"/>
-  <text x="315" y="286" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="68" font-weight="900">TM</text>
-  <text x="315" y="328" text-anchor="middle" fill="#67E8F9" font-family="monospace" font-size="14" font-weight="700" letter-spacing="2">FULL STACK</text>
+  <circle cx="315" cy="282" r="138" fill="#140B3B" fill-opacity="0.7" stroke="url(#accentGrad)" stroke-opacity="0.45" stroke-width="2"/>
+  <circle cx="315" cy="282" r="106" fill="none" stroke="#FFFFFF" stroke-opacity="0.14" stroke-dasharray="6 6" stroke-width="1.5"/>
 
   <!-- Floating Tech Orbs -->
-  <rect x="70" y="128" width="110" height="32" rx="16" fill="#1E1048" stroke="#F97316" stroke-width="1.5"/>
-  <text x="125" y="149" text-anchor="middle" fill="#FDBA74" font-family="system-ui, sans-serif" font-size="13" font-weight="700">Core Java</text>
+  <rect x="64" y="128" width="110" height="32" rx="16" fill="#1E1048" stroke="#F97316" stroke-width="1.5"/>
+  <text x="119" y="149" text-anchor="middle" fill="#FDBA74" font-family="system-ui, sans-serif" font-size="13" font-weight="700">Core Java</text>
 
-  <rect x="450" y="128" width="110" height="32" rx="16" fill="#1E1048" stroke="#A855F7" stroke-width="1.5"/>
-  <text x="505" y="149" text-anchor="middle" fill="#E9D5FF" font-family="system-ui, sans-serif" font-size="13" font-weight="700">Kotlin UI</text>
+  <rect x="456" y="128" width="110" height="32" rx="16" fill="#1E1048" stroke="#A855F7" stroke-width="1.5"/>
+  <text x="511" y="149" text-anchor="middle" fill="#E9D5FF" font-family="system-ui, sans-serif" font-size="13" font-weight="700">Kotlin UI</text>
 
-  <rect x="70" y="408" width="125" height="32" rx="16" fill="#0D2742" stroke="#22D3EE" stroke-width="1.5"/>
-  <text x="132" y="429" text-anchor="middle" fill="#A5F3FC" font-family="system-ui, sans-serif" font-size="13" font-weight="700">Web &amp; APIs</text>
+  <rect x="64" y="408" width="125" height="32" rx="16" fill="#0D2742" stroke="#22D3EE" stroke-width="1.5"/>
+  <text x="126" y="429" text-anchor="middle" fill="#A5F3FC" font-family="system-ui, sans-serif" font-size="13" font-weight="700">Web &amp; APIs</text>
 
-  <rect x="435" y="408" width="125" height="32" rx="16" fill="#0D2742" stroke="#34D399" stroke-width="1.5"/>
-  <text x="497" y="429" text-anchor="middle" fill="#A7F3D0" font-family="system-ui, sans-serif" font-size="13" font-weight="700">AI &amp; Agents</text>
+  <rect x="441" y="408" width="125" height="32" rx="16" fill="#0D2742" stroke="#34D399" stroke-width="1.5"/>
+  <text x="503" y="429" text-anchor="middle" fill="#A7F3D0" font-family="system-ui, sans-serif" font-size="13" font-weight="700">AI &amp; Agents</text>
 
   <!-- Name & Role -->
   <text x="50" y="518" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="34" font-weight="800">THIRUSELVAM M</text>
