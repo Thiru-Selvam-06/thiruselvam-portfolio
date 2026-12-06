@@ -43,6 +43,7 @@ uniform float uRadius;
 uniform float uGlare;
 uniform vec3 uFoil;
 uniform float uReady;
+uniform float uClearArt;
 
 out vec4 outColor;
 
@@ -276,14 +277,17 @@ void main() {
   vec3 foil = (layered ? tint : mix(tint, vec3(1.0), 0.12)) * (1.15 + 0.3 * sheen) + metal * glint * 1.2;
   float tilted = smoothstep(0.02, 0.21, length(sin(uTilt)));
   float awake = mix(0.2, 1.0, tilted);
-  float strength = uIntensity * f.mask * (1.0 - frame) * awake;
+  float inArtX = smoothstep(0.068, 0.082, uv.x) * (1.0 - smoothstep(0.918, 0.932, uv.x));
+  float inArtY = smoothstep(0.112, 0.126, uv.y) * (1.0 - smoothstep(0.515, 0.530, uv.y));
+  float artMask = inArtX * inArtY * uClearArt;
+  float strength = uIntensity * f.mask * (1.0 - frame) * awake * (1.0 - artMask);
   float band = uPreset == 5 ? spoke : layered ? 0.25 + 0.75 * smoothstep(0.3, 0.95, 0.5 + 0.5 * cos(phase * TAU * 0.5 + 1.3)) : 1.0;
   vec3 color = layered
     ? 1.0 - (1.0 - art) * (1.0 - clamp(foil * look.w * band * strength, 0.0, 1.0))
     : mix(art, foil, clamp(strength * look.w, 0.0, 1.0));
   color += sparkles(p, halfway, sweep, mix(0.55, 1.0, tilted)) * uEdge * frame;
   color += uFoil * sheen * 0.12 * frame;
-  color += vec3(sheen * 0.07 + shine * 0.3) * uGlare;
+  color += vec3(sheen * 0.07 + shine * 0.3) * uGlare * (1.0 - artMask * 0.85);
   color = pow(clamp(color, 0.0, 1.0), vec3(1.0 / 2.2));
   outColor = vec4(color * alpha, alpha);
 }
@@ -334,6 +338,7 @@ type HoloCardSettings = {
   tiltMax: number;
   hoverScale: number;
   idle: boolean;
+  clearPortraitArea: number;
 };
 
 export type HoloCardProps = {
@@ -353,6 +358,7 @@ export type HoloCardProps = {
   hoverScale?: number;
   idle?: boolean;
   shadow?: boolean;
+  clearPortraitArea?: boolean;
   className?: string;
   style?: CSSProperties;
 };
@@ -374,6 +380,7 @@ export default function HoloCard({
   hoverScale = 1.04,
   idle = true,
   shadow = true,
+  clearPortraitArea = false,
   className = "",
   style,
 }: HoloCardProps) {
@@ -404,6 +411,7 @@ export default function HoloCard({
       tiltMax: clamp(tiltMax, 0, 45),
       hoverScale: clamp(hoverScale, 0.8, 1.3),
       idle,
+      clearPortraitArea: clearPortraitArea ? 1 : 0,
     };
     flipRef.current = flippable && flipped;
     wakeRef.current?.();
@@ -497,6 +505,7 @@ export default function HoloCard({
           "uGlare",
           "uFoil",
           "uReady",
+          "uClearArt",
         ]) {
           uniforms[name] = gl.getUniformLocation(program, name);
         }
@@ -561,6 +570,7 @@ export default function HoloCard({
       gl.uniform1f(uniforms.uGlare, s.glare);
       gl.uniform3f(uniforms.uFoil, s.foil[0], s.foil[1], s.foil[2]);
       gl.uniform1f(uniforms.uReady, textureReady ? 1 : 0);
+      gl.uniform1f(uniforms.uClearArt, s.clearPortraitArea);
       gl.drawArrays(gl.TRIANGLES, 0, 3);
     };
 

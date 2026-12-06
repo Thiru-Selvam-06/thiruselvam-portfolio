@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Award, Expand, RotateCw } from "lucide-react";
+import { Expand, RotateCw } from "lucide-react";
 import Image from "next/image";
 import { useState } from "react";
 
@@ -101,7 +101,13 @@ export const NptelFlipCard = ({
                 className="absolute grid aspect-square w-[42px] place-content-center rounded-full bg-white text-zinc-950 shadow-lg"
                 style={{ top: "28px", right: "28px" }}
               >
-                <Award className="h-5 w-5" />
+                <Image
+                  src="/icons/certificate.png"
+                  alt="Certificate"
+                  width={28}
+                  height={28}
+                  className="object-contain"
+                />
               </div>
             </div>
 

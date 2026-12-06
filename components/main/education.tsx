@@ -1,4 +1,4 @@
-import { GraduationCap } from "lucide-react";
+import Image from "next/image";
 
 import AnimatedContent from "@/components/sub/animated-content";
 import { NptelFlipCard } from "@/components/sub/nptel-flip-card";
@@ -49,7 +49,15 @@ export const Education = () => {
               eyebrow={edu.period}
               title={edu.degree}
               subtitle={edu.cgpa}
-              icon={<GraduationCap className="h-5 w-5" />}
+              icon={
+                <Image
+                  src="/icons/book.png"
+                  alt="Education"
+                  width={28}
+                  height={28}
+                  className="object-contain"
+                />
+              }
               footerLeft={
                 <span className="text-xs text-zinc-400">{edu.details}</span>
               }

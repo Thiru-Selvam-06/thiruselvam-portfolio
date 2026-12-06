@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import { useState } from "react";
-import { ArrowLeft, ArrowRight, FolderGit2, Layers } from "lucide-react";
+import { ArrowLeft, ArrowRight, FolderGit2 } from "lucide-react";
 
 import AnimatedContent from "@/components/sub/animated-content";
 import CardSwap, { Card } from "@/components/sub/card-swap";
@@ -116,7 +116,15 @@ export const Projects = () => {
               <GlassCard
                 eyebrow={`0${activeIndex + 1} / 0${SHOWCASE_PROJECTS.length} • ${activeProject.subtitle}`}
                 title={activeProject.title}
-                icon={<Layers className="h-5 w-5" />}
+                icon={
+                  <Image
+                    src="/icons/rubiks.png"
+                    alt="Projects"
+                    width={42}
+                    height={42}
+                    className="h-full w-full rounded-full object-cover"
+                  />
+                }
                 actionLabel="View more"
                 onAction={() => setSelectedProject(activeProject.modalData)}
                 footerLeft={

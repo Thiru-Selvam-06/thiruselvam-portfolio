@@ -141,11 +141,12 @@ export default function FreelancingPage() {
               preset={preset}
               width={340}
               frame={4}
-              intensity={0.85}
+              intensity={0.65}
               edgeSparkle={0.85}
-              glare={0.5}
+              glare={0.4}
               tiltMax={14}
               hoverScale={1.04}
+              clearPortraitArea
               idle
               shadow
             />

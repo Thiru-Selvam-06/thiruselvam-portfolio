@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import { useState } from "react";
-import { Award, Briefcase, ExternalLink, Trophy } from "lucide-react";
+import { Award, Briefcase, ExternalLink } from "lucide-react";
 
 import AnimatedContent from "@/components/sub/animated-content";
 import { CertificateModal } from "@/components/sub/certificate-modal";
@@ -102,14 +102,25 @@ export const Experience = () => {
                       className="object-cover object-top"
                     />
                   </button>
-                  <div className="space-y-1">
-                    <p className="text-xs font-semibold text-white">
-                      Internship Completion Certificate
-                    </p>
-                    <p className="text-xs text-zinc-400 leading-relaxed">
-                      Ara Property Street Pvt Ltd • Signed by Deepak Kumar,
-                      Director
-                    </p>
+                  <div className="flex items-start gap-2.5">
+                    <div className="shrink-0 w-9 h-9 rounded-lg bg-white/10 border border-white/15 flex items-center justify-center p-1">
+                      <Image
+                        src="/icons/certificate.png"
+                        alt="Completion Certificate"
+                        width={26}
+                        height={26}
+                        className="object-contain"
+                      />
+                    </div>
+                    <div className="space-y-1">
+                      <p className="text-xs font-semibold text-white">
+                        Internship Completion Certificate
+                      </p>
+                      <p className="text-xs text-zinc-400 leading-relaxed">
+                        Ara Property Street Pvt Ltd • Signed by Deepak Kumar,
+                        Director
+                      </p>
+                    </div>
                   </div>
                 </div>
               )}
@@ -131,7 +142,15 @@ export const Experience = () => {
               eyebrow="Competitions"
               title="Achievements"
               subtitle="Intercollegiate Technical Fests"
-              icon={<Trophy className="h-5 w-5" />}
+              icon={
+                <Image
+                  src="/icons/trophy.png"
+                  alt="Achievements"
+                  width={28}
+                  height={28}
+                  className="object-contain"
+                />
+              }
             >
               <div className="space-y-3.5">
                 {ACHIEVEMENTS.map((achievement) => (
